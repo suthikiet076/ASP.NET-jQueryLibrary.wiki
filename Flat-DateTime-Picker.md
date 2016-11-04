@@ -2,15 +2,15 @@
 
 **วิธีการติดตั้ง**
 
-1. Download plugin from https://github.com/CuriousSolutions/DateTimePicker/zipball/master
+- Download plugin from https://github.com/CuriousSolutions/DateTimePicker/zipball/master
 
 <img src="https://www.img.in.th/images/41b6f7b55d55629b26713e5c99b1c42b.png" border="0">
 
-2. Extract file CuriousSolutions-DateTimePicker-0.1.35-1-g593a382
+- Extract file CuriousSolutions-DateTimePicker-0.1.35-1-g593a382
 
 <img src="https://www.img.in.th/images/9cba2ed2c2587b181f23e425c02cf752.png" border="0">
 
-3. Coding
+- Coding
 
 • Add this code in ```HTML <head>… </head> ```
 ```js
@@ -47,19 +47,19 @@
 
 **ตัวอย่างการใช้งานเบื้องต้น**
 
-1. เมื่อ Run file จะแสดง textbox
+- เมื่อ Run file จะแสดง textbox
 
 <img src="https://www.img.in.th/images/476285614bbaae29251b25a75bf02f31.png" border="0">
 
-2. คลิกที่ textbox จะมีหน้าต่างตัวเลือกวันที่และเวลาเป็น user interface ที่สวยงาม
+- คลิกที่ textbox จะมีหน้าต่างตัวเลือกวันที่และเวลาเป็น user interface ที่สวยงาม
 
 <img src="https://www.img.in.th/images/2c246d1222fcfff883d51a2368da2c20.png" border="0">
 
-3. เลื่อน slide bar เพื่อเลือกวันที่และเวลา
+- เลื่อน slide bar เพื่อเลือกวันที่และเวลา
 
-4. คลิก set เพื่อเลือกวันที่และเวลาที่ตั้งไว้
+- คลิก set เพื่อเลือกวันที่และเวลาที่ตั้งไว้
 
-5. คลิก clear เพื่อลบวันที่และเวลาที่เลือกไว้ และปิดหน้าต่างนี้
+- คลิก clear เพื่อลบวันที่และเวลาที่เลือกไว้ และปิดหน้าต่างนี้
 
 หน้าจอการแสดงผลลัพธ์
 
