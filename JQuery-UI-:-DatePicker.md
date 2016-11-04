@@ -5,27 +5,29 @@
 
 **ขั้นตอนที่ 1 : Download**
 
-1. Download file ได้ที่ http://jqueryui.com/download/
+- Download file ได้ที่ http://jqueryui.com/download/
 
-2. เลือก Version เป็น 1.9.2
+- เลือก Version เป็น 1.9.2
 
 <img src="https://www.img.in.th/images/257e6c565487ee9f64e092e028d413dc.png" border="0">
 
-3. สามารถเลือก Theme ที่ชอบได้
+- สามารถเลือก Theme ที่ชอบได้
 
 <img src="https://www.img.in.th/images/5db791751f31de6fa184889fb8e848a9.png" border="0">
 
-4. จากนั้นกด download ซึ่ง file ที่ได้จะเป็น file .zip
+- จากนั้นกด download ซึ่ง file ที่ได้จะเป็น file .zip
 
 **ขั้นตอนที่ 2 : Extract file**
 
-1. จะมี files ที่สำคัญอยู่ 3 ส่วน คือ
-
-<img src="https://www.img.in.th/images/824c25bed26cd985b79a27a63ab5addd.png" border="0">
+- จะมี files ที่สำคัญอยู่ 3 ส่วน คือ
 
 jquery-ui-1.9.2.custom.css
 
+<img src="https://www.img.in.th/images/824c25bed26cd985b79a27a63ab5addd.png" border="0">
+
 jquery-1.8.3.js และ jquery-ui-1.9.2.custom.js
+
+<img src="https://www.img.in.th/images/9165cc60ccf5d0f8b185dbf6e8a8b005.png" border="0">
 
 **ขั้นตอนที่ 3 : Import file**
 
