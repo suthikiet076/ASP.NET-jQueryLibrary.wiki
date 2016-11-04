@@ -9,7 +9,7 @@
 
 - เลือก Version เป็น 1.9.2
 
-<img src="https://www.img.in.th/images/257e6c565487ee9f64e092e028d413dc.png" border="0">
+<img src="https://www.img.in.th/images/c9513f4502f4078b23e67657a36679dc.png" border="0">
 
 - สามารถเลือก Theme ที่ชอบได้
 
