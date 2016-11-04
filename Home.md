@@ -1,7 +1,5 @@
-#Group Member
-
-## DateTime / calendar
-
+# DateTime / calendar
+## Group Member
 1. นาย จิรายุ ชิณวงศ์ 5730211011 IT
 2. นางสาว ภิญญาภรณ์ ชัยกลิ่น 5730211037 IT
 3. นางสาว แพรพลอย ขุนหมวก 5730211060 IT
