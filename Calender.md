@@ -50,7 +50,7 @@
 
 Sample Code
 
-<img src="https://www.img.in.th/images/96f44c41e275ea8231e7992b5420dd2c.png" border="0">
+<a href="https://www.img.in.th/image/9UAe"><img src="https://www.img.in.th/images/96f44c41e275ea8231e7992b5420dd2c.png" border="0"></a>
 
 ตัวอย่าง Function ของการ Input ค่าของวัน เดือน
 
