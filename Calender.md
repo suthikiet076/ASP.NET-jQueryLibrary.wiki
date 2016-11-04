@@ -44,11 +44,11 @@
 
 <img src="https://www.img.in.th/images/6b591e21de84b1766c122311542112cb.png" border="0">
 
-ผลลัพธ์
+**ผลลัพธ์**
 
 <img src="https://www.img.in.th/images/531d23014ef14ca534b8a1429edfa779.png" border="0">
 
-Sample Code
+**Sample Code**
 
 <a href="https://www.img.in.th/image/9UAe"><img src="https://www.img.in.th/images/96f44c41e275ea8231e7992b5420dd2c.png" border="0"></a>
 
