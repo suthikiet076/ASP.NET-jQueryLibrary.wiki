@@ -4,7 +4,7 @@
 
 1. Download file ได้ที่ https://fullcalendar.io/download/
 
-<img src="https://www.img.in.th/images/c35695a419d8753d71f289e60aabf48e.png" border="0">
+<img src="https://www.img.in.th/images/09f06d7da1d26935719d224dd851a641.jpg" border="0">
 
 2. กด download ซึ่งได้จะเป็น file .zip
 
