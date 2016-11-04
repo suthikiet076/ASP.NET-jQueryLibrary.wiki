@@ -30,8 +30,8 @@ jquery-1.8.3.js และ jquery-ui-1.9.2.custom.js
 <img src="https://www.img.in.th/images/9165cc60ccf5d0f8b185dbf6e8a8b005.png" border="0">
 
 **ขั้นตอนที่ 3 : Import file**
-
-       - นำ files ทั้ง 3 ไว้ใน folder เดียวกัน (ตัวอย่าง file)
+       
+- นำ files ทั้ง 3 ไว้ใน folder เดียวกัน (ตัวอย่าง file)
 
 ```HTML
    <head>
@@ -42,14 +42,12 @@ jquery-1.8.3.js และ jquery-ui-1.9.2.custom.js
    </head>
 ```
 
-<img src="https://www.img.in.th/images/9165cc60ccf5d0f8b185dbf6e8a8b005.png" border="0">
-
 **ขั้นตอนที่ 4 : Coding**
 
 ```HTML
-   <head>
-<script>
-       		            <!-- coding -->
+<head>
+   <script>
+       	<!-- coding -->
             $(function() {
                 $(":text").datepicker({
                     dateFormat:'dd/mm/yy', 
@@ -60,7 +58,7 @@ jquery-1.8.3.js และ jquery-ui-1.9.2.custom.js
                 });
             });     
   </script>
-	 </head>
+</head>
 
 <body>        
         <!-- test -->
@@ -69,13 +67,11 @@ jquery-1.8.3.js และ jquery-ui-1.9.2.custom.js
 ```
 **ตัวอย่างการใช้งานเบื้องต้น**
 
-<img src="https://www.img.in.th/images/0a900ea5a61692f6cace3224f1a7b949.png" border="0">
+- คลิกที่ text field ด้านล่าง จะแสดงปฏิทินขึ้นมา
 
-1. คลิกที่ text field ด้านล่าง จะแสดงปฏิทินขึ้นมา
+<img src="https://www.img.in.th/images/b211d10fd365dad837f09df4dc6f1323.png" border="0">
 
-<img src="https://www.img.in.th/images/da258bee1d4776450f141608b8983656.png" border="0">
-
-2. เลือกวันที่ หรือเลือกเดือน และปี จาก drop box ได้
+- เลือกวันที่ หรือเลือกเดือน และปี จาก drop box ได้
 
 <img src="https://www.img.in.th/images/bc09b11f324eab86542a54efc0ecc58a.png" border="0">
 
