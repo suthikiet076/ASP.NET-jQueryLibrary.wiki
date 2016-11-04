@@ -71,7 +71,7 @@ jquery-1.8.3.js และ jquery-ui-1.9.2.custom.js
 
 <img src="https://www.img.in.th/images/b211d10fd365dad837f09df4dc6f1323.png" border="0">
 
-- เลือกวันที่ หรือเลือกเดือน และปี จาก drop box ได้
+- เลือกวันที่จากตารางปฎิทิน และเลือกเดือนกับปีจาก drop box
 
 <img src="https://www.img.in.th/images/bc09b11f324eab86542a54efc0ecc58a.png" border="0">
 
@@ -79,7 +79,7 @@ jquery-1.8.3.js และ jquery-ui-1.9.2.custom.js
 
 <img src="https://www.img.in.th/images/0551d4ba25519cce3918391049c10c65.png" border="0">
 
-**sample code**
+**Sample Code**
 
 ```HTML
   <html>
