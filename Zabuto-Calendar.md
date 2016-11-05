@@ -125,3 +125,5 @@ nav_icon	object	Override 'prev' and/or 'next' icon html
 ```
 
 Donwload [here](https://plugins.jquery.com/zabuto_calendar/)
+
+More Information : [here](http://zabuto.com/dev/calendar/examples/)
